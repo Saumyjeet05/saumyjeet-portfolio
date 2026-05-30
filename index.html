@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Saumyjeet Kumar — AI Researcher, CS Student at MMMUT Gorakhpur. Portfolio showcasing projects in Machine Learning, Robotics, IoT, and Computer Vision.">
+  <title>Saumyjeet Kumar — AI Researcher & CS Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300;1,9..40,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Animated Background Orbs -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="cursor-spinner" id="cursorSpinner"></div>
+  <div id="cursorTrail" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="#hero" class="nav-logo">SK<span class="accent">.</span></a>
+      <div class="nav-links">
+        <a href="#about" class="nav-link">[02] About</a>
+        <a href="#projects" class="nav-link">[06] Projects</a>
+        <a href="#experience" class="nav-link">[08] Experience</a>
+        <a href="#contact" class="nav-link nav-link-cta">[09] Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== [01] HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-label"><span class="mono">[01]</span> Introduction</div>
+      <h1 class="hero-title">
+        <span class="hero-line" style="--line-delay: 0">Building the <em>future</em></span>
+        <span class="hero-line" style="--line-delay: 1">through <em>code</em> &amp;</span>
+        <span class="hero-line" style="--line-delay: 2"><em>intelligence.</em></span>
+      </h1>
+      <p class="hero-sub">
+        Computer Science student at MMMUT Gorakhpur · AI Researcher · IIT Dhanbad Intern
+      </p>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-number">7+</span>
+        <span class="stat-label">Achievements</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number">5+</span>
+        <span class="stat-label">Projects</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number">2025</span>
+        <span class="stat-label">Enrolled</span>
+      </div>
+    </div>
+    <a href="#about" class="hero-scroll">
+      <span class="mono">Scroll to explore</span>
+      <span class="scroll-arrow">↓</span>
+    </a>
+  </section>
+
+  <!-- ===================== MARQUEE TICKER ===================== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span class="marquee-content">AI · MACHINE LEARNING · ROBOTICS · IOT · IMAGE PROCESSING · COMPUTER VISION · OPEN SOURCE · WEB DEVELOPMENT · AI · MACHINE LEARNING · ROBOTICS · IOT · IMAGE PROCESSING · COMPUTER VISION · OPEN SOURCE · WEB DEVELOPMENT · AI · MACHINE LEARNING · ROBOTICS · IOT · IMAGE PROCESSING · COMPUTER VISION · OPEN SOURCE · WEB DEVELOPMENT · AI · MACHINE LEARNING · ROBOTICS · IOT · IMAGE PROCESSING · COMPUTER VISION · OPEN SOURCE · WEB DEVELOPMENT ·</span>
+    </div>
+  </div>
+
+  <!-- ===================== [02] ABOUT ===================== -->
+  <section class="section" id="about">
+    <div class="section-header reveal">
+      <span class="section-number mono">[02]</span>
+      <h2 class="section-title">About <em>me</em></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-photo-col">
+        <div class="photo-wrapper reveal-photo" id="photoTilt" data-tilt>
+          <div class="photo-frame"></div>
+          <div class="photo-container">
+            <img src="profile.png?v=4" alt="Saumyjeet Kumar" class="profile-img">
+          </div>
+          <div class="photo-glow"></div>
+        </div>
+        <div class="photo-tag mono reveal">Saumyjeet Kumar</div>
+      </div>
+      <div class="about-text-col">
+        <p class="about-bio reveal">
+          I'm Saumyjeet Kumar, a Computer Science &amp; Engineering student at Madan Mohan Malaviya University of Technology, Gorakhpur. Passionate about AI, Machine Learning, Robotics and IoT. From building Cascade Mask R-CNN segmentation systems to radio-controlled aircraft, I turn ideas into real-world solutions. Interned at IIT Dhanbad on Image Processing and Instance Segmentation.
+        </p>
+        <div class="info-grid reveal">
+          <div class="info-cell">
+            <span class="info-label mono">Location</span>
+            <span class="info-value">Gorakhpur, India</span>
+          </div>
+          <div class="info-cell">
+            <span class="info-label mono">Degree</span>
+            <span class="info-value">B.Tech CSE (2025–2029)</span>
+          </div>
+          <div class="info-cell">
+            <span class="info-label mono">Email</span>
+            <span class="info-value">psaumyjeet07@gmail.com</span>
+          </div>
+          <div class="info-cell">
+            <span class="info-label mono">LinkedIn</span>
+            <span class="info-value"><a href="https://tinyurl.com/Saumyjeet" target="_blank" rel="noopener">tinyurl.com/Saumyjeet</a></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== [03] EDUCATION ===================== -->
+  <section class="section" id="education">
+    <div class="section-header reveal">
+      <span class="section-number mono">[03]</span>
+      <h2 class="section-title">Education</h2>
+    </div>
+    <div class="edu-list">
+      <div class="edu-row reveal">
+        <span class="edu-year mono">2025–2029</span>
+        <div class="edu-info">
+          <span class="edu-degree">B.Tech. Computer Science &amp; Engineering</span>
+          <span class="edu-school">Madan Mohan Malaviya University of Technology, Gorakhpur</span>
+        </div>
+        <span class="edu-score">7.4 <em>CGPA</em></span>
+      </div>
+      <div class="edu-row reveal">
+        <span class="edu-year mono">2024</span>
+        <div class="edu-info">
+          <span class="edu-degree">Class XII CBSE</span>
+          <span class="edu-school">Army Public School, Kunraghat, Gorakhpur</span>
+        </div>
+        <span class="edu-score">84.3<em>%</em></span>
+      </div>
+      <div class="edu-row reveal">
+        <span class="edu-year mono">2022</span>
+        <div class="edu-info">
+          <span class="edu-degree">Class X CBSE</span>
+          <span class="edu-school">Army Public School, Kunraghat, Gorakhpur</span>
+        </div>
+        <span class="edu-score">88.6<em>%</em></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== [04] SKILLS ===================== -->
+  <section class="section" id="skills">
+    <div class="section-header reveal">
+      <span class="section-number mono">[04]</span>
+      <h2 class="section-title">Skills</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <h3 class="skill-category mono">Languages &amp; Tools</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">C</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">HTML</span>
+          <span class="skill-tag">CSS</span>
+          <span class="skill-tag">MySQL</span>
+          <span class="skill-tag">Arduino IDE</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <h3 class="skill-category mono">AI / ML &amp; Vision</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">OpenCV</span>
+          <span class="skill-tag">Roboflow</span>
+          <span class="skill-tag">Google Colab</span>
+          <span class="skill-tag">Machine Learning</span>
+          <span class="skill-tag">Deep Learning</span>
+          <span class="skill-tag">Image Processing</span>
+          <span class="skill-tag">Instance Segmentation</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <h3 class="skill-category mono">Design &amp; Productivity</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Adobe Photoshop</span>
+          <span class="skill-tag">Adobe Lightroom</span>
+          <span class="skill-tag">MS Excel</span>
+          <span class="skill-tag">MS Word</span>
+          <span class="skill-tag">PowerPoint</span>
+          <span class="skill-tag">Web Designing</span>
+          <span class="skill-tag">Database Management</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== [05] ACHIEVEMENTS ===================== -->
+  <section class="section" id="achievements">
+    <div class="section-header reveal">
+      <span class="section-number mono">[05]</span>
+      <h2 class="section-title">Achievements</h2>
+    </div>
+    <div class="achievements-list">
+      <div class="achievement-row reveal" data-index="01">
+        <span class="ach-num mono">01</span>
+        <span class="ach-title">First Position — Market Matrix (Annual Finance Fest)</span>
+        <span class="ach-badge badge-gold">1st Place</span>
+      </div>
+      <div class="achievement-row reveal" data-index="02">
+        <span class="ach-num mono">02</span>
+        <span class="ach-title">First Runner-up — Malaviyan Aeromodelling Competition (Techfest)</span>
+        <span class="ach-badge badge-silver">Runner-up</span>
+      </div>
+      <div class="achievement-row reveal" data-index="03">
+        <span class="ach-num mono">03</span>
+        <span class="ach-title">Second Runner-up — ROBOVERSE'25, IEEE Student Branch</span>
+        <span class="ach-badge badge-bronze">2nd Runner</span>
+      </div>
+      <div class="achievement-row reveal" data-index="04">
+        <span class="ach-num mono">04</span>
+        <span class="ach-title">Second Runner-up — Infinity Heist (Annual Finance Fest)</span>
+        <span class="ach-badge badge-bronze">2nd Runner</span>
+      </div>
+      <div class="achievement-row reveal" data-index="05">
+        <span class="ach-num mono">05</span>
+        <span class="ach-title">Special Appreciation — Swiftwings'25, Drone &amp; IoT Club</span>
+        <span class="ach-badge badge-special">Special</span>
+      </div>
+      <div class="achievement-row reveal" data-index="06">
+        <span class="ach-num mono">06</span>
+        <span class="ach-title">Hackstrom Finalist among 2,500 Teams, HWI &amp; Devnovate</span>
+        <span class="ach-badge badge-special">Finalist</span>
+      </div>
+      <div class="achievement-row reveal" data-index="07">
+        <span class="ach-num mono">07</span>
+        <span class="ach-title">Special Appreciation — IDEATHON, Flux Society</span>
+        <span class="ach-badge badge-special">Special</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== [06] PROJECTS ===================== -->
+  <section class="section" id="projects">
+    <div class="section-header reveal">
+      <span class="section-number mono">[06]</span>
+      <h2 class="section-title">Projects</h2>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <span class="project-num mono">01</span>
+        <div class="project-img-carousel" id="prism-carousel">
+          <div class="carousel-track">
+            <div class="carousel-slide active">
+              <img src="prism_segmentation.jpg" alt="PRISM Instance Segmentation Overview">
+            </div>
+            <div class="carousel-slide">
+              <img src="prism_segmentation_2.jpg" alt="PRISM Instance Segmentation Detail">
+            </div>
+          </div>
+          <button class="carousel-prev" aria-label="Previous Slide">←</button>
+          <button class="carousel-next" aria-label="Next Slide">→</button>
+          <div class="carousel-dots">
+            <span class="carousel-dot active"></span>
+            <span class="carousel-dot"></span>
+          </div>
+        </div>
+        <h3 class="project-title">PRISM</h3>
+        <p class="project-desc">Precision Research-grade Instance Segmentation for Materials. Cascade Mask R-CNN + Swin Transformer, particle detection, segmentation and measurement with high-resolution tiled inference.</p>
+        <div class="project-tags">
+          <span class="project-tag">Python</span>
+          <span class="project-tag">OpenCV</span>
+          <span class="project-tag">Roboflow</span>
+          <span class="project-tag">Swin Transformer</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <span class="project-num mono">02</span>
+        <div class="project-img-carousel" id="healthcare-carousel">
+          <div class="carousel-track">
+            <div class="carousel-slide active">
+              <img src="sarthi_hero.png" alt="SARTHI Healthcare AI Hero">
+            </div>
+            <div class="carousel-slide">
+              <img src="sarthi_features.png" alt="SARTHI Healthcare AI Features">
+            </div>
+            <div class="carousel-slide">
+              <img src="sarthi_how_it_works.png" alt="SARTHI Healthcare AI How It Works">
+            </div>
+          </div>
+          <button class="carousel-prev" aria-label="Previous Slide">←</button>
+          <button class="carousel-next" aria-label="Next Slide">→</button>
+          <div class="carousel-dots">
+            <span class="carousel-dot active"></span>
+            <span class="carousel-dot"></span>
+            <span class="carousel-dot"></span>
+          </div>
+        </div>
+        <h3 class="project-title">SARTHI (Healthcare AI)</h3>
+        <p class="project-desc">Verified knowledge-based medical triage system and healthcare assistant. Analyzes symptoms using a 100% verified medical dataset drawn from authoritative textbooks. Maps symptoms to conditions, triages severity, and recommends OTC medicines or specialist referrals with zero hallucinations.</p>
+        <div class="project-tags">
+          <span class="project-tag">Python</span>
+          <span class="project-tag">NLP</span>
+          <span class="project-tag">Rule-Based AI</span>
+          <span class="project-tag">Medical Dataset</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <span class="project-num mono">03</span>
+        <div class="project-img-carousel" id="robot-carousel">
+          <div class="carousel-track">
+            <div class="carousel-slide active">
+              <img src="robot_car_1.jpg" alt="Line Follower Robot Megatron">
+            </div>
+            <div class="carousel-slide">
+              <img src="robot_car_2.jpg" alt="Line Follower Robot Chassis">
+            </div>
+          </div>
+          <button class="carousel-prev" aria-label="Previous Slide">←</button>
+          <button class="carousel-next" aria-label="Next Slide">→</button>
+          <div class="carousel-dots">
+            <span class="carousel-dot active"></span>
+            <span class="carousel-dot"></span>
+          </div>
+        </div>
+        <h3 class="project-title">Line Follower Robot</h3>
+        <p class="project-desc">Sensor-Based Line Follower with Real-Time Obstacle Detection and Avoidance built at ROBOVERSE'25.</p>
+        <div class="project-tags">
+          <span class="project-tag">Arduino</span>
+          <span class="project-tag">Sensors</span>
+          <span class="project-tag">Embedded Systems</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <span class="project-num mono">04</span>
+        <div class="project-img-carousel">
+          <div class="carousel-track">
+            <div class="carousel-slide active">
+              <img src="rc_plane.jpg" alt="Fixed-Wing RC Aircraft">
+            </div>
+          </div>
+        </div>
+        <h3 class="project-title">Fixed-Wing RC Aircraft</h3>
+        <p class="project-desc">Radio-Controlled Fixed-Wing Aircraft built at Swiftwings'25.</p>
+        <div class="project-tags">
+          <span class="project-tag">IoT</span>
+          <span class="project-tag">Drones</span>
+          <span class="project-tag">RC Systems</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== [07] CERTIFICATES ===================== -->
+  <section class="section" id="certificates">
+    <div class="section-header reveal">
+      <span class="section-number mono">[07]</span>
+      <h2 class="section-title">Certificates</h2>
+    </div>
+    <div class="certs-grid">
+      <div class="cert-card reveal">
+        <img src="cert_mac.jpg?v=2" alt="TECHSRIJAN'26 MAC Certificate" class="cert-img">
+        <span class="cert-name mono">TECHSRIJAN'26 MAC</span>
+      </div>
+      <div class="cert-card reveal">
+        <img src="cert_hackstrom.jpg?v=2" alt="HWI HACKSTROM'26 Certificate" class="cert-img">
+        <span class="cert-name mono">HWI HACKSTROM'26</span>
+      </div>
+      <div class="cert-card reveal">
+        <img src="cert_roboverse.jpg" alt="ROBOVERSE'25 Certificate" class="cert-img">
+        <span class="cert-name mono">ROBOVERSE'25</span>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-placeholder">
+          <span>[ Upload Certificate Image ]</span>
+        </div>
+        <span class="cert-name mono">SOAR AI SKILL INDIA</span>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-placeholder">
+          <span>[ Upload Certificate Image ]</span>
+        </div>
+        <span class="cert-name mono">MAC'26</span>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-placeholder">
+          <span>[ Upload Certificate Image ]</span>
+        </div>
+        <span class="cert-name mono">MYGOV CYBER SECURITY</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== [08] EXPERIENCE ===================== -->
+  <section class="section" id="experience">
+    <div class="section-header reveal">
+      <span class="section-number mono">[08]</span>
+      <h2 class="section-title">Experience</h2>
+    </div>
+    <div class="exp-list">
+      <div class="exp-row reveal">
+        <div class="exp-meta">
+          <span class="exp-type mono">Internship</span>
+          <span class="exp-year mono">2026</span>
+        </div>
+        <div class="exp-content">
+          <h3 class="exp-title">Image Processing &amp; Instance Segmentation Intern</h3>
+          <p class="exp-place">IIT Dhanbad — under Asst. Prof. Omkar Mypati</p>
+          <p class="exp-desc">Research on advanced image processing and instance segmentation techniques for materials science applications.</p>
+        </div>
+      </div>
+      <div class="exp-row reveal">
+        <div class="exp-meta">
+          <span class="exp-type mono">Open Source</span>
+          <span class="exp-year mono">2026</span>
+        </div>
+        <div class="exp-content">
+          <h3 class="exp-title">Student Ambassador &amp; AI Agent Track Contributor</h3>
+          <p class="exp-place">GirlScript Summer of Code 2026</p>
+          <p class="exp-desc">Contributing to open-source AI agent projects and serving as student ambassador for the program.</p>
+        </div>
+      </div>
+      <div class="exp-row reveal">
+        <div class="exp-meta">
+          <span class="exp-type mono">Leadership</span>
+          <span class="exp-year mono">2025–26</span>
+        </div>
+        <div class="exp-content">
+          <h3 class="exp-title">Executive Member</h3>
+          <p class="exp-place">FLUX Society, Music Club (Cultural Synod) &amp; Sports Sub Council — MMMUT</p>
+          <p class="exp-desc">Active leadership roles across multiple student bodies and cultural organizations.</p>
+        </div>
+      </div>
+      <div class="exp-row reveal">
+        <div class="exp-meta">
+          <span class="exp-type mono">Volunteer</span>
+          <span class="exp-year mono">2025</span>
+        </div>
+        <div class="exp-content">
+          <h3 class="exp-title">Conference Volunteer</h3>
+          <p class="exp-place">International Conference of Green Technology and Sustainable Solution — IEEE STB</p>
+          <p class="exp-desc">Volunteered at the international conference supporting logistics and event coordination.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== [09] CONTACT ===================== -->
+  <section class="section" id="contact">
+    <div class="section-header reveal">
+      <span class="section-number mono">[09]</span>
+      <h2 class="section-title">Let's <em>connect.</em></h2>
+    </div>
+    <div class="contact-list">
+      <a href="mailto:psaumyjeet07@gmail.com" class="contact-row reveal">
+        <span class="contact-label mono">Email</span>
+        <span class="contact-value">psaumyjeet07@gmail.com</span>
+        <span class="contact-arrow accent">→</span>
+      </a>
+      <a href="https://tinyurl.com/Saumyjeet" target="_blank" rel="noopener" class="contact-row reveal">
+        <span class="contact-label mono">LinkedIn</span>
+        <span class="contact-value">tinyurl.com/Saumyjeet</span>
+        <span class="contact-arrow accent">→</span>
+      </a>
+      <a href="tel:+919235937501" class="contact-row reveal">
+        <span class="contact-label mono">Phone</span>
+        <span class="contact-value">+91 9235937501</span>
+        <span class="contact-arrow accent">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <span class="footer-left">© 2026 Saumyjeet Kumar</span>
+    <span class="footer-right mono">MMMUT · Gorakhpur · India</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
